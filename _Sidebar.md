@@ -5,4 +5,4 @@
 
 ## Info
 * [Content Toolkit](Content-toolkit)
-* [Workflows]
+* [Workflows](Workflows)
