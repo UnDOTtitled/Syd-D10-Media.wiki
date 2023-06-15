@@ -1,12 +1,12 @@
 # Intro
-Syd D10 Spektrix is a direct copy of [Syd D10 Media](https://github.com/UnDOTtitled/Syd-D10-Media) with additional Spektrix related modules & config. Due to the way Pantheon Upstreams work, they must be separate repos (only `master` branch can be used by their systems). The [Syd 9 Spektrix](https://github.com/TincanPipPip/Syd-D9-Spektrix) should *never* be directly modified. Any changes must be done on the `spektrix` branch of Syd D9
+Syd D10 Spektrix is a direct copy of [Syd D10 Media](https://github.com/UnDOTtitled/Syd-D10-Media) with additional Spektrix related modules & config. Due to the way Pantheon Upstreams work, they must be separate repos (only `master` branch can be used by their systems). The [Syd D10 Spektrix](https://github.com/UnDOTtitled/Syd-D10-Spektrix) should *never* be directly modified. Any changes must be done on the `spektrix` branch of Syd D10
 
 ## Setup
-- Setup this repo as a blank local D9 site
+- Setup this repo as a blank local D10 site
 - Add a remote to the Spektrix Upstream repo:
 ```
 git checkout spektrix
-git remote add spektrix git@github.com:TincanPipPip/Syd-D9-Spektrix.git
+git remote add spektrix git@github.com:UnDOTtitled/Syd-D10-Spektrix.git
 ```
 
 ## Notes
