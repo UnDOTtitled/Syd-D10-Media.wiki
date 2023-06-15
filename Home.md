@@ -7,6 +7,7 @@
 
 - Removal of unnecessary default Drupal modules & settings
 - Composer Workflow
+- Media Entities
 - Rebuild cache access for clients
 - PHPCS running on module installation
 - Removal of default content types, leaving `page` and `homepage`.
