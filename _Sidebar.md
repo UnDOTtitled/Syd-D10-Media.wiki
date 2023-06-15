@@ -1,4 +1,4 @@
-# Syd D9
+# Syd D10
 * [Home](Home)
 * [Installation](Installation)
 * [Updating Syd](Updating-Syd-&-Syd-Spektrix-Upstreams)
