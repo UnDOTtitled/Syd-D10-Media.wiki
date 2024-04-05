@@ -18,7 +18,7 @@
 3. Once installed, in the Pantheon dashboard set the site to run in `Git` mode
 4. Create a backup in the Pantheon dashboard (you can leave this running whilst you continue the next steps)
 5. Clone the repo to your local machine
-6. Run `ddev start`
+6. Change project name in `.ddev/config.yaml` & Run `ddev start`
 7. Once the container is running, run `ddev composer install`
 8. Edit `./.ddev/config.yaml` L15 to contain your Terminus machine code, e.g:
 ```yml
